@@ -1,0 +1,1 @@
+Either an identifier (for a variable), or a literal.
