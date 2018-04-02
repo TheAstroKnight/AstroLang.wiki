@@ -1,1 +1,0 @@
-Starts with a letter. Any proceeding characters are letters, numbers or a mix of both.
