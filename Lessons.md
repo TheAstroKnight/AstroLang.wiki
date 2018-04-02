@@ -1,1 +1,0 @@
-In this section, you can learn more about Astro Lang. You will learn the basics, such as using variables and methods. After you've learned the basics, it's possible to get into more complex lessons.
