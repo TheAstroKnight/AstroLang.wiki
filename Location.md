@@ -1,0 +1,1 @@
+Location for a file, for example `me.astroknight.MyClass`. Dots represent backslashes.
